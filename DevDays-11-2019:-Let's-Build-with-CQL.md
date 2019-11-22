@@ -19,10 +19,18 @@ Find the exercises in the examples tab.
 
 ### CDS Exercises
 
+During the hands-on session of the tutorial, you will learn how decision support can be represented in FHIR, and how that decision support can be shared, evaluated, and integrated with existing systems to help facilitate delivery of evidence into practice.
+
+After completing this tutorial, you will be able to:
+-  Instantiate and populate a CQF Ruler with Opioid CDS Content
+-  Validate the functionality of the resulting CQF Ruler
+-  Understand how that service can be integrated with existing EHRs using CDS Hooks
+
+
 Walk through the [Opioid CDS Quick Start](http://build.fhir.org/ig/cqframework/opioid-cds/quick-start.html).
 
 If you're not comfortable with deploying the CDS service locally, feel free to use the CDS service at http://measure.eval.kanvix.com/cqf-ruler-dstu3/cds-services.
 
 I can provide additional requests if you finish the quick start guide early.
 
-Have fun! Feel free to ask questions if you get stuck.
+Have fun, and remember to ask for help if you get stuck!

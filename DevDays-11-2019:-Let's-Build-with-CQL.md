@@ -22,3 +22,7 @@ Find the exercises in the examples tab.
 Walk through the [Opioid CDS Quick Start](http://build.fhir.org/ig/cqframework/opioid-cds/quick-start.html).
 
 If you're not comfortable with deploying the CDS service locally, feel free to use the CDS service at http://measure.eval.kanvix.com/cqf-ruler-dstu3/cds-services.
+
+I can provide additional requests if you finish the quick start guide early.
+
+Have fun! Feel free to ask questions if you get stuck.

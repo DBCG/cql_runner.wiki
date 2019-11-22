@@ -6,7 +6,15 @@ We will be using the following online editor to complete CQL exercises quality m
 
 [CQL Runner](http://cql-runner.dataphoria.org)
 
+**NOTE** this editor will NOT save your progress! If you reload the page or switch to another example, your work will be lost.  
+
 Find the exercises in the examples tab.
+
+Alternatively, you may use the Atom Editor, which has a language-cql plugin that provides syntax highlighting and semantic validation.
+
+Download: https://atom.io
+Install package from command line: `apm install language-cql@2.0.11`
+If the package does not appear to be working, use the ctrl+shift+p (command for Mac) and select the Window: Reload option.
 
 #### Use Cases
 -  Colorectal Cancer Screening

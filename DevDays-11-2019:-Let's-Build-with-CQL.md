@@ -10,11 +10,13 @@ We will be using the following online editor to complete CQL exercises quality m
 
 Find the exercises in the examples tab.
 
-Alternatively, you may use the Atom Editor, which has a language-cql plugin that provides syntax highlighting and semantic validation.
+Alternatively, you may use the Atom Editor for authoring, which has a language-cql plugin that provides syntax highlighting and semantic validation.
 
 Download: https://atom.io
 Install package from command line: `apm install language-cql@2.0.11`
 If the package does not appear to be working, use the ctrl+shift+p (command for Mac) and select the Window: Reload option.
+
+Then create a file with .cql extension and copy-paste the example from the CQL Runner.
 
 #### Use Cases
 -  Colorectal Cancer Screening

@@ -1,12 +1,12 @@
 ## Let's Build with CQL
 
-Find the exercises in the examples tab.
-
 ### Quality Measurement Exercises
 
 We will be using the following online editor to complete CQL exercises for both quality measure and CDS authoring using FHIR STU3:
 
 [CQL Runner](http://cql-runner.dataphoria.org)
+
+Find the exercises in the examples tab.
 
 #### Use Cases
 -  Colorectal Cancer Screening
